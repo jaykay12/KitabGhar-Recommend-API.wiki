@@ -41,9 +41,18 @@ KitabGhar-Recommend-API/
 
 ## API Files
 
-* **dbconnections.py** : Loads DB configurations from ENV files & return DB Connection object
+* **dbconnections.py** : Loads DB configurations from ENV files & return DB Connection object.
 
-**dataprovider.py**
+* **dataprovider.py** :    
+Comprises of 2 classes which provide separate functionalities.
+   * HashingFunctionality
+       * getHashUsers : Accesses `users` table from DB & provides dictionary of users.
+       * getHashBooks : Accesses `books` table from DB & provides dictionary of books.
+   * DynamicRecommendations
+       * generateHashes : Calls `self.HashingFunctionality` to generate dictionary of users & books.
+       * getDynamicRating : Accesses `reviews` table from DB & returns a python list `ratingData`.
+       * getDataMatrix : Uses `ratingData` & numpy to create & returns `dataMatrix`.
+       * getSimilarityMatrix : Uses `dataMatrix`, numpy & scipy to create & returns `itemSimilarityMatrix`.
 
 **recommender.py**
 
