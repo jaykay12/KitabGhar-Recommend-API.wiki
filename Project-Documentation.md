@@ -41,7 +41,7 @@ KitabGhar-Recommend-API/
 
 ## API Files
 
-**dbconnections.py**
+* **dbconnections.py** : Loads DB configurations from ENV files & return DB Connection object
 
 **dataprovider.py**
 
@@ -49,6 +49,9 @@ KitabGhar-Recommend-API/
 
 **app.py**
 
-**test_api.py**
+* **test_api.py** : File containing basic unit tests for recommendations end points:
+   * test_PopularityRecommendationsSales
+   * test_PopularityRecommendationsRatings
+   * test_ItemSimilarityREcommendations
 
 ---
