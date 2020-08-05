@@ -23,9 +23,11 @@ KitabGhar-Recommend-API/
 
 ---
 
-**development.env**
+## Project Files
 
-**kitabghar.sql**
+**development.env** : ENV Configuration file for loading dev properties, not a part of git repo. Requires to be added during project build
+
+**kitabghar.sql** : Database dump file for loading schema & raw data for running basic recommendations
 
 **Recommender-NB.ipynb**
 
@@ -37,7 +39,7 @@ KitabGhar-Recommend-API/
 
 **start.sh**
 
-#### api
+## API Files
 
 **dbconnections.py**
 
