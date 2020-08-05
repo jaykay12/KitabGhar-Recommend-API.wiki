@@ -4,11 +4,11 @@
 jalaz@jalaz-personal:~/Documents/Github$ tree KitabGhar-Recommend-API/
 KitabGhar-Recommend-API/
 ├── api
-│   ├── app.py
-│   ├── dataprovider.py
-│   ├── dbconnections.py
-│   ├── recommender.py
-│   └── test_api.py
+│   ├── app.py
+│   ├── dataprovider.py
+│   ├── dbconnections.py
+│   ├── recommender.py
+│   └── test_api.py
 ├── development.env
 ├── KitabGhar.sql
 ├── README.md
@@ -47,7 +47,11 @@ KitabGhar-Recommend-API/
 
 **recommender.py**
 
-**app.py**
+* **app.py** : Main file which runs the flask server & serves all routes to the outside world.    
+Uses 3 separate objects initiated from `recommender.py` & serves all 3 types of recommendations
+   * PopularityRecommendationsSales
+   * PopularityRecommendationsRatings
+   * ItemSimilarityREcommendations
 
 * **test_api.py** : File containing basic unit tests for recommendations end points:
    * test_PopularityRecommendationsSales
