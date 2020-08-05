@@ -25,19 +25,19 @@ KitabGhar-Recommend-API/
 
 ## Project Files
 
-**development.env** : ENV Configuration file for loading dev properties, not a part of git repo. Requires to be added during project build
+* **development.env** : ENV Configuration file for loading dev properties, not a part of git repo. Requires to be added during project build
 
-**kitabghar.sql** : Database dump file for loading schema & raw data for running basic recommendations
+* **kitabghar.sql** : Database dump file for loading schema & raw data for running basic recommendations
 
-**Recommender-NB.ipynb**
+* **Recommender-NB.ipynb** : IPython notebook file for R&D purposes.
 
-**requirements.txt**
+* **requirements.txt** : File used for specifying what python packages are required to run the API
 
-**Run-API.md**
+* **Run-API.md** : File which contains instructions to build & run the API on local machine
 
-**run-tests.sh**
+* **run-tests.sh** :  Bash file for running unit tests
 
-**start.sh**
+* **start.sh** : Bash file for starting flask server & running the API
 
 ## API Files
 
