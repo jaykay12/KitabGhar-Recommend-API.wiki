@@ -41,8 +41,6 @@ KitabGhar-Recommend-API/
 
 ## API Files
 
-* **dbconnections.py** : Loads DB configurations from ENV files & return DB Connection object.
-
 * **dataprovider.py** :    
 Comprises of 2 classes which provide separate functionalities.
    * HashingFunctionality
@@ -54,7 +52,24 @@ Comprises of 2 classes which provide separate functionalities.
        * getDataMatrix : Uses `ratingData` & numpy to create & returns `dataMatrix`.
        * getSimilarityMatrix : Uses `dataMatrix`, numpy & scipy to create & returns `itemSimilarityMatrix`.
 
-**recommender.py**
+* **dbconnections.py** : Loads DB configurations from ENV files & return DB Connection object.
+
+* **recommender.py** :     
+Comprises of 3 classes which provide 3 supported recommendations
+   * PopularityRecommenderSales
+       * gatherSalesData : 
+       * generateRecommendations : 
+       * getRecommendations : 
+   * PopularityRecommenderRatings
+       * gatherRatingsData : 
+       * generateRecommendations : 
+       * getRecommendations : 
+   * ItemSimilarityRecommender
+       * generateHashes : 
+       * gatherPersonalisedData : 
+       * generateMatrices : 
+       * generateRecommendations : 
+       * getRecommendations : 
 
 * **app.py** : Main file which runs the flask server & serves all routes to the outside world.    
 Uses 3 separate objects initiated from `recommender.py` & serves all 3 types of recommendations
