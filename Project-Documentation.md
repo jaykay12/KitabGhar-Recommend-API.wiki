@@ -83,3 +83,27 @@ Uses 3 separate objects initiated from `recommender.py` & serves all 3 types of 
    * test_ItemSimilarityREcommendations
 
 ---
+
+## Collaborative-Filtering implementation for Item-Item Similarity
+
+**Ratings Data extracted for entire platform:**
+```python
+[(jalaz.kumar,PROG1001,3),(sukhbir.singh,NOV1002,5),(jalaz.kumar,NOV1001,1),(narendra.dodwaria,ACAD1001,5),(saurabh.kumar,NOV1003,2)]
+```
+**Data-Matrix created:**
+|Book-ID/USER-ID|PROG1001|ACAD1001|NOV1001|NOV1002|NOV1003|
+|---|---|---|---|---|---|
+|**jalaz.kumar**|3| |1| | |
+|**sukhbir.singh**| | | |5| |
+|**narendra.dodwaria**| |5| | | |
+|**saurabh.kumar**| | | | |2|
+
+**Item to Item Similarity-Matrix created:**
+|Book-ID/Book-ID|PROG1001|ACAD1001|NOV1001|NOV1002|NOV1003|
+|---|---|---|---|---|---|
+|**PROG1001**| | | | | |
+|**ACAD1001**| | | | | |
+|**NOV1001**| | | | | |
+|**NOV1002**| | | | | |
+|**NOV1003**| | | | | |
+
