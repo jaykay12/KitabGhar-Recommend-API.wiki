@@ -57,19 +57,19 @@ Comprises of 2 classes which provide separate functionalities.
 * **recommender.py** :     
 Comprises of 3 classes which provide 3 supported recommendations
    * PopularityRecommenderSales
-       * gatherSalesData : 
-       * generateRecommendations : 
-       * getRecommendations : 
+       * gatherSalesData : Accesses `shelfs` table from Db & provides sale count of each book. Returns a python list `purchaseBooksCounter`.
+       * generateRecommendations : Uses `purchaseBooksCounter` to generate top 5 recommendations & stores in `finalRecommendations`.
+       * getRecommendations : Accessor function exposed to the outer world for `finalRecommendations`.
    * PopularityRecommenderRatings
-       * gatherRatingsData : 
-       * generateRecommendations : 
-       * getRecommendations : 
+       * gatherRatingsData : Accesses `reviews` table from DB & generates normalisedRatings for each book. Return a python list `ratingCalculatorBooks`.
+       * generateRecommendations : Uses `ratingCalculatorBooks` to generate top 5 recommendations & stores in `finalRecommendations`.
+       * getRecommendations : Accessor function exposed to the outer world for `finalRecommendations`.
    * ItemSimilarityRecommender
-       * generateHashes : 
-       * gatherPersonalisedData : 
-       * generateMatrices : 
-       * generateRecommendations : 
-       * getRecommendations : 
+       * generateHashes : Calls `dataprovider.HashingFunctionality` to generate dictionary of users & books.
+       * gatherPersonalisedData : Accesses `shelfs` table from DB & retrieves personal readings of user & stores in `alreadyBooksRead` & `alreadyRecommended`.
+       * generateMatrices : Calls `dataprovider.DynamicRecommendations` for computing & extracting matrices & stores item-item cosine similarity in `itemSimilarityMatrix`
+       * generateRecommendations : Uses `alreadyBooksRead`, `alreadyRecommended` & `itemSimilarityMatrix` to generate top 18 recommendations & stores in `finalRecommendations`.
+       * getRecommendations : Accessor function exposed to the outer world for `finalRecommendations`.
 
 * **app.py** : Main file which runs the flask server & serves all routes to the outside world.    
 Uses 3 separate objects initiated from `recommender.py` & serves all 3 types of recommendations
